@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class CarresImpairs {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Combien de valeurs : ");
+        int n = sc.nextInt();
+
+        int[] impairs = new int[n]; // tableau pour stocker les nombres impairs
+        int[] carres = new int[n];  // tableau pour stocker les carrés
+
+        int nombre = 1; // premier nombre impair
+        for (int i = 0; i < n; i++) {
+            impairs[i] = nombre;
+            carres[i] = nombre * nombre;
+            nombre += 2; // passe au nombre impair suivant
+        }
+
+        // Affichage des résultats
+        for (int i = 0; i < n; i++) {
+            System.out.println(impairs[i] + " a pour carre " + carres[i]);
+        }
+    }
+}
